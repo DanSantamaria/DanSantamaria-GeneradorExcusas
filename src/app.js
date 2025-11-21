@@ -1,11 +1,3 @@
-import "bootstrap";
-import "./style.css";
-
-
-import "./assets/img/rigo-baby.jpg";
-import "./assets/img/4geeks.ico";
-
-
 let who = ['The dog', 'An alien', 'The president', 'My wife', 'My boss'];
 let action = ['ate', 'peed', 'abducted', 'broke', 'burned', 'sold'];
 let what = ['my homework', 'my phone', 'the car', 'my keys', 'the guitar'];
